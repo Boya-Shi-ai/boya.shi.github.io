@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Boya Shi — Personal Site</title>
+    <meta name="description" content="Portfolio and personal site of Boya Shi: projects, experience, and ways to get in touch." />
+    <meta property="og:title" content="Boya Shi — Personal Site">
+    <meta property="og:description" content="Projects, experience, contact." />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="zh_CN" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <a class="brand" href="#top" aria-label="Go to top">Boya&nbsp;Shi</a>
+        <nav class="nav" aria-label="Primary">
+          <a href="#about">关于我</a>
+          <a href="#projects">项目</a>
+          <a href="#experience">经历</a>
+          <a href="#contact">联系</a>
+          <button id="themeToggle" class="theme-toggle" aria-label="Toggle color theme">🌓</button>
+        </nav>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="container hero-grid">
+          <div>
+            <h1>你好，我是 <span class="accent">Boya Shi</span></h1>
+            <p class="lede">这里是我的个人主页。我对 <strong>AI / Web 开发</strong> 和优秀的用户体验充满热情。</p>
+            <div class="actions">
+              <a class="button primary" href="#projects" aria-label="View projects">查看项目</a>
+              <a class="button" href="assets/resume.pdf" target="_blank" rel="noopener" aria-label="Open resume">下载简历</a>
+            </div>
+          </div>
+          <figure class="hero-card" aria-label="Avatar">
+            <img src="assets/avatar.svg" alt="Boya Shi 的头像占位图" />
+          </figure>
+        </div>
+      </section>
+
+      <section id="about" class="section">
+        <div class="container">
+          <h2>关于我</h2>
+          <p>这是一段简介。你可以在 <code>index.html</code> 中直接编辑本段内容，或者在 <code>README.md</code> 里按照说明替换为你的真实介绍。</p>
+          <ul class="tags">
+            <li>JavaScript</li>
+            <li>Python</li>
+            <li>LLMs</li>
+            <li>Product</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="projects" class="section alt">
+        <div class="container">
+          <h2>项目</h2>
+          <div id="projectGrid" class="grid"></div>
+        </div>
+      </section>
+
+      <section id="experience" class="section">
+        <div class="container">
+          <h2>经历</h2>
+          <div class="timeline">
+            <article>
+              <h3>你的公司 / 职位</h3>
+              <p class="muted">2023 — 至今</p>
+              <p>在此填写你的工作/研究/实习经历亮点。</p>
+            </article>
+            <article>
+              <h3>过去的经历</h3>
+              <p class="muted">2021 — 2023</p>
+              <p>用一句话描述影响和成果，尽量量化。</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section alt">
+        <div class="container">
+          <h2>联系</h2>
+          <p>邮箱：<a href="mailto:you@example.com">you@example.com</a> · GitHub：<a href="https://github.com/" target="_blank" rel="noopener">@Boya-Shi</a> · LinkedIn：<a href="#" target="_blank" rel="noopener">你的主页</a></p>
+          <form class="contact-form" name="contact" onsubmit="return false;" aria-label="Contact form (static demo)">
+            <input type="text" placeholder="你的名字" required />
+            <input type="email" placeholder="邮箱" required />
+            <textarea rows="4" placeholder="留言"></textarea>
+            <button class="button primary" type="submit">发送（示例）</button>
+          </form>
+          <p class="muted small">（这是静态示例表单；要接收消息，可接入 Formspree、Netlify Forms 等服务。）</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>© <span id="year"></span> Boya Shi · 用 GitHub Pages 构建</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

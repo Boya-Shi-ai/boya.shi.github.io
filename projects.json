@@ -1,0 +1,14 @@
+[
+  {
+    "title": "示例项目 A",
+    "description": "一句话简介，说明做了什么、用了哪些技术、结果如何。",
+    "demo": "#",
+    "repo": "https://github.com/"
+  },
+  {
+    "title": "示例项目 B",
+    "description": "可以替换为你的真实项目。",
+    "demo": "#",
+    "repo": "https://github.com/"
+  }
+]
